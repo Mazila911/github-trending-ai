@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-05T19:56:27.652Z",
+  "last_updated": "2026-12-06T05:56:34.087Z",
   "period": "daily",
   "projects": [
     {
       "project_id": 521655652,
       "rank": 1,
-      "stars_gained": 513,
+      "stars_gained": 499,
       "category": "overall"
     },
     {
       "project_id": 557075997,
       "rank": 2,
-      "stars_gained": 10,
+      "stars_gained": 11,
       "category": "overall"
     },
     {
       "project_id": 65514205,
       "rank": 3,
-      "stars_gained": 13,
+      "stars_gained": 9,
       "category": "overall"
     },
     {
       "project_id": 268424739,
       "rank": 4,
-      "stars_gained": 37,
+      "stars_gained": 54,
       "category": "overall"
     },
     {
       "project_id": 28699471,
       "rank": 5,
-      "stars_gained": 48,
+      "stars_gained": 51,
       "category": "overall"
     },
     {
@@ -41,13 +41,13 @@
     {
       "project_id": 560284721,
       "rank": 7,
-      "stars_gained": 26,
+      "stars_gained": 35,
       "category": "overall"
     },
     {
       "project_id": 132750724,
       "rank": 8,
-      "stars_gained": 204,
+      "stars_gained": 215,
       "category": "overall"
     },
     {
@@ -59,13 +59,13 @@
     {
       "project_id": 543276238,
       "rank": 10,
-      "stars_gained": 12,
+      "stars_gained": 13,
       "category": "overall"
     },
     {
       "project_id": 135516270,
       "rank": 11,
-      "stars_gained": 19,
+      "stars_gained": 20,
       "category": "overall"
     },
     {
@@ -77,19 +77,19 @@
     {
       "project_id": 11171548,
       "rank": 13,
-      "stars_gained": 23,
+      "stars_gained": 25,
       "category": "overall"
     },
     {
       "project_id": 245166720,
       "rank": 14,
-      "stars_gained": 24,
+      "stars_gained": 36,
       "category": "overall"
     },
     {
       "project_id": 264154402,
       "rank": 15,
-      "stars_gained": 18,
+      "stars_gained": 19,
       "category": "overall"
     },
     {
@@ -101,55 +101,55 @@
     {
       "project_id": 134017286,
       "rank": 17,
-      "stars_gained": 36,
+      "stars_gained": 41,
       "category": "overall"
     },
     {
       "project_id": 241178673,
       "rank": 18,
-      "stars_gained": 16,
+      "stars_gained": 17,
       "category": "overall"
     },
     {
       "project_id": 221981891,
       "rank": 19,
-      "stars_gained": 104,
+      "stars_gained": 107,
       "category": "overall"
     },
     {
       "project_id": 567938688,
       "rank": 20,
-      "stars_gained": 2,
+      "stars_gained": 3,
       "category": "overall"
     },
     {
       "project_id": 402945349,
       "rank": 21,
-      "stars_gained": 8,
+      "stars_gained": 7,
       "category": "overall"
     },
     {
       "project_id": 319779344,
       "rank": 22,
-      "stars_gained": 4,
+      "stars_gained": 5,
       "category": "overall"
     },
     {
       "project_id": 21737465,
       "rank": 23,
-      "stars_gained": 562,
+      "stars_gained": 539,
       "category": "overall"
     },
     {
       "project_id": 377163326,
       "rank": 24,
-      "stars_gained": 36,
+      "stars_gained": 47,
       "category": "overall"
     },
     {
       "project_id": 281073868,
       "rank": 25,
-      "stars_gained": 14,
+      "stars_gained": 8,
       "category": "overall"
     },
     {
@@ -167,61 +167,61 @@
     {
       "project_id": 235860204,
       "rank": 28,
-      "stars_gained": 5,
+      "stars_gained": 4,
       "category": "overall"
     },
     {
       "project_id": 266417772,
       "rank": 29,
-      "stars_gained": 19,
+      "stars_gained": 18,
       "category": "overall"
     },
     {
       "project_id": 21872392,
       "rank": 30,
-      "stars_gained": 6,
+      "stars_gained": 3,
       "category": "overall"
     },
     {
       "project_id": 423775360,
       "rank": 31,
-      "stars_gained": 3,
+      "stars_gained": 1,
       "category": "overall"
     },
     {
       "project_id": 501292795,
       "rank": 32,
-      "stars_gained": 12,
+      "stars_gained": 13,
       "category": "overall"
     },
     {
       "project_id": 307260205,
       "rank": 33,
-      "stars_gained": 271,
+      "stars_gained": 273,
       "category": "overall"
     },
     {
       "project_id": 235901813,
       "rank": 34,
-      "stars_gained": 22,
+      "stars_gained": 24,
       "category": "overall"
     },
     {
       "project_id": 91948540,
       "rank": 35,
-      "stars_gained": 11,
+      "stars_gained": 9,
       "category": "overall"
     },
     {
       "project_id": 471527576,
       "rank": 36,
-      "stars_gained": 11,
+      "stars_gained": 6,
       "category": "overall"
     },
     {
       "project_id": 155220641,
       "rank": 37,
-      "stars_gained": 58,
+      "stars_gained": 51,
       "category": "overall"
     },
     {
@@ -233,19 +233,19 @@
     {
       "project_id": 290909192,
       "rank": 39,
-      "stars_gained": 15,
+      "stars_gained": 13,
       "category": "overall"
     },
     {
       "project_id": 179163124,
       "rank": 40,
-      "stars_gained": 18,
+      "stars_gained": 14,
       "category": "overall"
     },
     {
       "project_id": 498011141,
       "rank": 41,
-      "stars_gained": 11,
+      "stars_gained": 13,
       "category": "overall"
     },
     {
@@ -263,13 +263,13 @@
     {
       "project_id": 92946971,
       "rank": 44,
-      "stars_gained": 15,
+      "stars_gained": 12,
       "category": "overall"
     },
     {
       "project_id": 396569538,
       "rank": 45,
-      "stars_gained": 18,
+      "stars_gained": 21,
       "category": "overall"
     },
     {
@@ -281,37 +281,37 @@
     {
       "project_id": 286301447,
       "rank": 47,
-      "stars_gained": 4,
+      "stars_gained": 7,
       "category": "overall"
     },
     {
       "project_id": 326404870,
       "rank": 48,
-      "stars_gained": 4,
+      "stars_gained": 6,
       "category": "overall"
     },
     {
       "project_id": 280557054,
       "rank": 49,
-      "stars_gained": 48,
+      "stars_gained": 18,
       "category": "overall"
     },
     {
       "project_id": 257485422,
       "rank": 50,
-      "stars_gained": 73,
+      "stars_gained": 46,
       "category": "overall"
     },
     {
       "project_id": 7122594,
       "rank": 51,
-      "stars_gained": 32,
+      "stars_gained": 15,
       "category": "overall"
     },
     {
       "project_id": 254328371,
       "rank": 52,
-      "stars_gained": 7,
+      "stars_gained": 8,
       "category": "overall"
     },
     {
@@ -323,37 +323,37 @@
     {
       "project_id": 452269390,
       "rank": 54,
-      "stars_gained": 17,
+      "stars_gained": 15,
       "category": "overall"
     },
     {
       "project_id": 500289888,
       "rank": 55,
-      "stars_gained": 2,
+      "stars_gained": 6,
       "category": "overall"
     },
     {
       "project_id": 285902689,
       "rank": 56,
-      "stars_gained": 3,
+      "stars_gained": 1,
       "category": "overall"
     },
     {
       "project_id": 573661753,
       "rank": 57,
-      "stars_gained": 18,
+      "stars_gained": 28,
       "category": "overall"
     },
     {
       "project_id": 137078487,
       "rank": 58,
-      "stars_gained": 32,
+      "stars_gained": 22,
       "category": "overall"
     },
     {
       "project_id": 400215964,
       "rank": 59,
-      "stars_gained": 5,
+      "stars_gained": 3,
       "category": "overall"
     },
     {
@@ -365,43 +365,43 @@
     {
       "project_id": 53538899,
       "rank": 61,
-      "stars_gained": 4,
+      "stars_gained": 10,
       "category": "overall"
     },
     {
       "project_id": 407242578,
       "rank": 62,
-      "stars_gained": 2,
+      "stars_gained": 0,
       "category": "overall"
     },
     {
       "project_id": 350360184,
       "rank": 63,
-      "stars_gained": 19,
+      "stars_gained": 27,
       "category": "overall"
     },
     {
       "project_id": 313641207,
       "rank": 64,
-      "stars_gained": 14,
+      "stars_gained": 10,
       "category": "overall"
     },
     {
       "project_id": 436297812,
       "rank": 65,
-      "stars_gained": 27,
+      "stars_gained": 30,
       "category": "overall"
     },
     {
       "project_id": 455229168,
       "rank": 66,
-      "stars_gained": 62,
+      "stars_gained": 59,
       "category": "overall"
     },
     {
       "project_id": 459944886,
       "rank": 67,
-      "stars_gained": 18,
+      "stars_gained": 9,
       "category": "overall"
     },
     {
@@ -419,7 +419,7 @@
     {
       "project_id": 74293321,
       "rank": 70,
-      "stars_gained": 63,
+      "stars_gained": 30,
       "category": "overall"
     },
     {
@@ -443,25 +443,25 @@
     {
       "project_id": 106087444,
       "rank": 74,
-      "stars_gained": 14,
+      "stars_gained": 7,
       "category": "overall"
     },
     {
       "project_id": 6498492,
       "rank": 75,
-      "stars_gained": 9,
+      "stars_gained": 5,
       "category": "overall"
     },
     {
       "project_id": 92443980,
       "rank": 76,
-      "stars_gained": 17,
+      "stars_gained": 11,
       "category": "overall"
     },
     {
       "project_id": 23088740,
       "rank": 77,
-      "stars_gained": 25,
+      "stars_gained": 19,
       "category": "overall"
     },
     {
@@ -473,7 +473,7 @@
     {
       "project_id": 6720403,
       "rank": 79,
-      "stars_gained": 10,
+      "stars_gained": 9,
       "category": "overall"
     },
     {
@@ -485,25 +485,25 @@
     {
       "project_id": 243546335,
       "rank": 81,
-      "stars_gained": 9,
+      "stars_gained": 12,
       "category": "overall"
     },
     {
       "project_id": 45646037,
       "rank": 82,
-      "stars_gained": 5,
+      "stars_gained": 0,
       "category": "overall"
     },
     {
       "project_id": 53370988,
       "rank": 83,
-      "stars_gained": 3,
+      "stars_gained": 12,
       "category": "overall"
     },
     {
       "project_id": 316836816,
       "rank": 84,
-      "stars_gained": 13,
+      "stars_gained": 11,
       "category": "overall"
     },
     {
@@ -527,31 +527,31 @@
     {
       "project_id": 135614069,
       "rank": 88,
-      "stars_gained": 1,
+      "stars_gained": 2,
       "category": "overall"
     },
     {
       "project_id": 299354207,
       "rank": 89,
-      "stars_gained": 181,
+      "stars_gained": 177,
       "category": "overall"
     },
     {
       "project_id": 138552196,
       "rank": 90,
-      "stars_gained": 26,
+      "stars_gained": 22,
       "category": "overall"
     },
     {
       "project_id": 67836789,
       "rank": 91,
-      "stars_gained": 17,
+      "stars_gained": 20,
       "category": "overall"
     },
     {
       "project_id": 519895363,
       "rank": 92,
-      "stars_gained": 32,
+      "stars_gained": 37,
       "category": "overall"
     },
     {
@@ -563,13 +563,13 @@
     {
       "project_id": 148686316,
       "rank": 94,
-      "stars_gained": 10,
+      "stars_gained": 14,
       "category": "overall"
     },
     {
       "project_id": 72125332,
       "rank": 95,
-      "stars_gained": 3,
+      "stars_gained": 1,
       "category": "overall"
     },
     {
@@ -581,25 +581,25 @@
     {
       "project_id": 197081291,
       "rank": 97,
-      "stars_gained": 7,
+      "stars_gained": 8,
       "category": "overall"
     },
     {
       "project_id": 469877060,
       "rank": 98,
-      "stars_gained": 6,
+      "stars_gained": 7,
       "category": "overall"
     },
     {
       "project_id": 201517171,
       "rank": 99,
-      "stars_gained": 13,
+      "stars_gained": 15,
       "category": "overall"
     },
     {
       "project_id": 302827809,
       "rank": 100,
-      "stars_gained": 0,
+      "stars_gained": 1,
       "category": "overall"
     },
     {
@@ -611,37 +611,37 @@
     {
       "project_id": 488804911,
       "rank": 102,
-      "stars_gained": 8,
+      "stars_gained": 11,
       "category": "overall"
     },
     {
       "project_id": 3390243,
       "rank": 103,
-      "stars_gained": 17,
+      "stars_gained": 19,
       "category": "overall"
     },
     {
       "project_id": 114742422,
       "rank": 104,
-      "stars_gained": 2,
+      "stars_gained": 1,
       "category": "overall"
     },
     {
       "project_id": 205042455,
       "rank": 105,
-      "stars_gained": 23,
+      "stars_gained": 10,
       "category": "overall"
     },
     {
       "project_id": 322484700,
       "rank": 106,
-      "stars_gained": 20,
+      "stars_gained": 18,
       "category": "overall"
     },
     {
       "project_id": 21938243,
       "rank": 107,
-      "stars_gained": 31,
+      "stars_gained": 32,
       "category": "overall"
     },
     {
@@ -653,31 +653,31 @@
     {
       "project_id": 109291007,
       "rank": 109,
-      "stars_gained": 7,
+      "stars_gained": 6,
       "category": "overall"
     },
     {
       "project_id": 511691380,
       "rank": 110,
-      "stars_gained": 1,
+      "stars_gained": 2,
       "category": "overall"
     },
     {
       "project_id": 290243101,
       "rank": 111,
-      "stars_gained": 17,
+      "stars_gained": 16,
       "category": "overall"
     },
     {
       "project_id": 167596393,
       "rank": 112,
-      "stars_gained": 18,
+      "stars_gained": 16,
       "category": "overall"
     },
     {
       "project_id": 180687624,
       "rank": 113,
-      "stars_gained": 20,
+      "stars_gained": 19,
       "category": "overall"
     },
     {
@@ -695,37 +695,37 @@
     {
       "project_id": 440752086,
       "rank": 116,
-      "stars_gained": 22,
+      "stars_gained": 12,
       "category": "overall"
     },
     {
       "project_id": 21540759,
       "rank": 117,
-      "stars_gained": 186,
+      "stars_gained": 175,
       "category": "overall"
     },
     {
       "project_id": 396856161,
       "rank": 118,
-      "stars_gained": 3,
+      "stars_gained": 2,
       "category": "overall"
     },
     {
       "project_id": 157554479,
       "rank": 119,
-      "stars_gained": 19,
+      "stars_gained": 10,
       "category": "overall"
     },
     {
       "project_id": 187335810,
       "rank": 120,
-      "stars_gained": 12,
+      "stars_gained": 9,
       "category": "overall"
     },
     {
       "project_id": 29207621,
       "rank": 121,
-      "stars_gained": 43,
+      "stars_gained": 44,
       "category": "overall"
     },
     {
@@ -743,37 +743,37 @@
     {
       "project_id": 367284699,
       "rank": 124,
-      "stars_gained": 12,
+      "stars_gained": 6,
       "category": "overall"
     },
     {
       "project_id": 302670797,
       "rank": 125,
-      "stars_gained": 6,
+      "stars_gained": 3,
       "category": "overall"
     },
     {
       "project_id": 119190187,
       "rank": 126,
-      "stars_gained": 24,
+      "stars_gained": 31,
       "category": "overall"
     },
     {
       "project_id": 46089560,
       "rank": 127,
-      "stars_gained": 5,
+      "stars_gained": 4,
       "category": "overall"
     },
     {
       "project_id": 335952417,
       "rank": 128,
-      "stars_gained": 3,
+      "stars_gained": 2,
       "category": "overall"
     },
     {
       "project_id": 230660669,
       "rank": 129,
-      "stars_gained": 6,
+      "stars_gained": 7,
       "category": "overall"
     }
   ]
